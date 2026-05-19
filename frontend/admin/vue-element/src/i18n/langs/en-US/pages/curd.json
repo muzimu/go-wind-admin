@@ -33,8 +33,8 @@
     "file": "File",
     "dragText": "Drop file here, or ",
     "clickText": "click to upload",
-    "fileTypeTip": "*.xlsx / *.xls",
-    "downloadTemplate": "Download Template"
+    "fileTypeTip": "*.xlsx / *.xls format files",
+    "downloadTemplate": "Download Import Template"
   },
   "message": {
     "selectDeleteItems": "Please select items to delete",
