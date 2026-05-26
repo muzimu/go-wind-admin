@@ -256,7 +256,8 @@ const PermissionGroupList: React.FC<PermissionGroupListProps> = ({
             },
             style: {
               cursor: 'pointer',
-              background: record.id === currentGroupId ? 'var(--ant-color-primary-bg)' : undefined,
+              outline: record.id === currentGroupId ? '2px solid var(--ant-color-primary)' : undefined,
+              outlineOffset: '-2px',
             },
           })}
         />
